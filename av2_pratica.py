@@ -29,7 +29,7 @@ def cadastrar(lista):
     titulo = ler_texto("Título: ")
     genero = ler_texto("Gênero: ")
     ano = ler_inteiro("Ano de lançamento: ")
-    nota = ler_nota("Nota (0 a 10): ")
+    nota = ler_nota("Nota de (0/10): ")
     filme = {
         "codigo": codigo,
         "titulo": titulo,
@@ -38,7 +38,7 @@ def cadastrar(lista):
         "nota": nota,
     }
     lista.append(filme)
-    print("Filme cadastrado")
+    print("Filme cadastrado com sucesso!")
 
 
 def listar(lista):
@@ -97,13 +97,13 @@ def buscar_registro(lista):
         titulo = ler_texto("Título do filme: ")
         posicao, comparacoes = buscar_por_titulo(lista, titulo)
     else:
-        print("Opção inválida.")
+        print("Opção inessistente.")
         return
     # Se a posição for -1, o filme não existe na lista
     if posicao == -1:
         print("Filme não encontrado.")
     else:
-        print("Filme encontrado!")
+        print("Filme encontrado!!!")
         mostrar_filme(lista[posicao])
     print(f"Comparações realizadas: {comparacoes}")
 
@@ -174,7 +174,7 @@ def main(lista):
         elif opcao == "4":
             remover(lista)
         elif opcao == "5":
-            print("Encerrando o sistema. Até logo!")
+            print("Tenha um bom dia. Divirtace!")
         else:
             print("Opção inválida. Escolha um número de 1 a 5.")
 
