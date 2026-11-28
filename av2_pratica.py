@@ -1,4 +1,4 @@
-# 1. LISTA DE DADOS
+# LISTA DE FILMES
 filmes = [
     {"codigo": 1, "titulo": "O Rei Leão", "genero": "Animação", "ano": 1994, "nota": 8.5},
     {"codigo": 2, "titulo": "Matrix", "genero": "Ficção científica", "ano": 1999, "nota": 8.7},
